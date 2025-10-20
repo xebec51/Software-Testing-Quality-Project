@@ -1,0 +1,8 @@
+# Abaikan semua folder node_modules di sub-direktori
+**/node_modules
+
+# Abaikan file log npm
+npm-debug.log*
+
+# Abaikan file sistem operasi
+.DS_Store
